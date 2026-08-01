@@ -5,7 +5,7 @@ arXiv:2605.16301](https://arxiv.org/abs/2605.16301)) is distinguishable from
 published sycophancy and general capability orderings, plus the two experiments
 I plan to run next.
 
-**Read it here: [FILL, your GitHub Pages URL]**
+**[Read it here](https://shrlxmp.github.io/manta-analysis-v1/)**
 
 ## Summary
 
@@ -66,7 +66,7 @@ the code:
 Matching models across three sources is the step most likely to be wrong, since
 MANTA does not always state model variants or reasoning settings and the other
 sources use different names for what may be the same model. Corrections are
-welcome, by issue or by email at [FILL].
+welcome!.
 
 Revisions are tracked in this repository's commit history. Substantive changes to
 any claim will be noted at the top of the writeup rather than made silently.
