@@ -256,7 +256,8 @@
 <p>The four explanations are not equally expensive to test, and they are not independent. H3 and H4 concern the validity of the measurement itself, so a result on either changes how a test of H1 against H2 should be read. I therefore propose two experiments, run in that order.</p>
 
 <h3>Experiment 1: swap the scenario generator</h3>
-
+<p><a href="https://github.com/shrlxmp/manta-analysis-v1/blob/main/experiment-1-plan.md">Read the proposed pilot plan</a> (not results).</p>
+  
 <p><strong>Design.</strong> MANTA releases the verbatim scenario-generation prompt in its appendix, including the style constraints. I regenerate a matched scenario set by passing that identical prompt to GPT-5.5 in place of claude-sonnet-4, then evaluate the same target models on both scenario sets within a single time window. Rubric, pressure taxonomy, judge assignment and harness are held fixed. The scenario author is the only manipulated variable. Both scenario sets are additionally scored for evaluation-likeness, since a change of generator may shift realism as a side effect and H4 would otherwise be confounded with H3.</p>
 
 <p><strong>Why this is cheap.</strong> The design introduces no second rubric, so MANTA's published validation transfers unchanged and no human annotation panel is required. This is the main reason it runs first.</p>
